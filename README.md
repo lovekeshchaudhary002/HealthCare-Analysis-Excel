@@ -11,11 +11,6 @@ medical conditions, hospital admissions, treatment costs, insurance providers, a
 
 ## 🎯 Business Problem
 
-The healthcare dataset contains **55,500 patient records**, making it difficult to quickly understand patient demographics, 
-admission patterns, medical conditions, treatment costs, and hospital performance.
-
-### Goal
-
 * How many patients were admitted each year?
 * Which age groups have the highest number of patients?
 * Which medical conditions are most common?
@@ -37,16 +32,6 @@ admission patterns, medical conditions, treatment costs, and hospital performanc
 * Analyzed medical conditions, insurance providers, hospitals, and doctors
 * Created visualizations and an interactive dashboard
 * Converted raw healthcare data into meaningful business insights
-
----
-
-## 🛠️ Tools & Methodology
-
-**Tool:** Microsoft Excel
-
-### Techniques Used
-
-`Data Preparation → PivotTables → KPI Analysis → Data Visualization → Dashboard → Insights`
 
 ---
 
@@ -101,8 +86,6 @@ The analysis shows:
 * **Average Treatment Cost:** $25,539.32
 * **Average Days of Stay:** 15.51 days
 
-**Insight:** The dashboard provides a centralized view of treatment costs and patient stay duration, helping identify overall healthcare utilization patterns.
-
 ---
 
 # 🏆 Top Hospitals & Doctors
@@ -120,23 +103,6 @@ The analysis shows:
 ### Top Doctors by Patient Count
 
 The analysis also identifies doctors with the highest patient counts, including **Michael Smith, John Smith, Robert Smith, James Smith, and Michael Johnson**.
-
----
-
-# 🚀 Business Value Created
-
-This project transforms **55,500 patient-level records into a centralized healthcare analytics dashboard**.
-
-It enables stakeholders to:
-
-* Monitor patient admission trends
-* Understand patient demographics
-* Identify common medical conditions
-* Analyze admission types
-* Monitor treatment costs
-* Compare insurance providers
-* Identify hospitals and doctors with higher patient volumes
-* Understand average patient stay duration
 
 ---
 
